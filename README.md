@@ -55,10 +55,10 @@ It also includes six visualisations covering regional sales, shipping modes, yea
 
 ## Project Files
 
-- [View Power BI Dashboard (PDF)](Superstore_Dashboard.pdf)
-- [Download Dataset (Excel)](SampleSuperstore.xlsx)
+- [View Power BI Dashboard (PDF)](powerBi%202nd%20class.pdf)
+- [Download Dataset (Excel)](Sample%20Superstore.xlsx)
 - [View Dashboard Preview (PNG)](Superstore_Dashboard_Preview.png)
-
+  
 ## Conclusion
 
 This project demonstrates how Power BI can be used to analyse business data, identify sales patterns and communicate meaningful insights through interactive dashboards.
