@@ -56,7 +56,7 @@ It also includes six visualisations covering regional sales, shipping modes, yea
 ## Project Files
 
 - [View Power BI Dashboard (PDF)](Superstore_Dashboard.pdf)
-- [Download Dataset (Excel)](Sample Superstore.xlsx)
+- [Download Dataset (Excel)](SampleSuperstore.xlsx)
 - [View Dashboard Preview (PNG)](Superstore_Dashboard_Preview.png)
 
 ## Conclusion
